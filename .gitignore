@@ -4,3 +4,6 @@ node_modules/
 !.env.example
 data/api.txt
 .DS_Store
+.postman/
+/postman/
+/assignment_submissions/week-*_test_postman/
